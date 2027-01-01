@@ -2,6 +2,19 @@ apiVersion: v1
 entries:
   trilium-notes:
   - apiVersion: v2
+    appVersion: 0.109.1
+    created: "2027-01-01T15:31:21.042802422Z"
+    description: A Helm chart for Trilium Notes.
+    digest: de91efa7a575b5d7608a08f17be602bcce4961edd05b7659b91877a727cc2c21
+    maintainers:
+    - name: st3iny
+      url: https://github.com/st3iny
+    name: trilium-notes
+    type: application
+    urls:
+    - https://github.com/st3iny/charts/releases/download/trilium-notes-3.25.0/trilium-notes-3.25.0.tgz
+    version: 3.25.0
+  - apiVersion: v2
     appVersion: 0.106.1
     created: "2026-11-01T17:54:11.602140437Z"
     description: A Helm chart for Trilium Notes.
@@ -404,4 +417,4 @@ entries:
     urls:
     - https://github.com/st3iny/charts/releases/download/trilium-notes-2.31.1/trilium-notes-2.31.1.tgz
     version: 2.31.1
-generated: "2026-11-01T17:54:11.602504947Z"
+generated: "2027-01-01T15:31:21.04298232Z"
